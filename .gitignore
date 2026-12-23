@@ -13,3 +13,7 @@ $RECYCLE.BIN/
 
 # hugo
 resources/_gen/
+.hugo_build.lock
+
+# direnv
+.direnv
