@@ -1,10 +1,10 @@
 ---
 title: "[WIP] HMS Alert, 1/48, Trident Models"
-date: 2025-05-25
+date: 2026-12-23
 slug: trident-alert
-tags: ["WIP", "WoodenKit", "1/48", "Trident Models", "Plank on Frame", "POF", 2024, 2025]
+tags: ["WIP", "WoodenKit", "1/48", "Trident Models", "Plank on Frame", "POF", 2024, 2025, 2026]
 categories: [ships]
-feature_image: /images/models/trident-alert/wip_13_1920.webp
+feature_image: /images/models/trident-alert/wip_15_1920.webp
 ---
 
 Since I started building wooden kits, I looked at the Plank-on-Frame models with great awe.
@@ -118,6 +118,7 @@ Same varnish was applied where frames will sit in the cradle.
 
 
 ### Bow cant frames
+*February - March 2024*
 
 After assembling the cradle and the keel, I can say that **the engineering of this kit makes me very happy**.
 As an engineer myself I definitely dig the design and all the thought that went into it.
@@ -181,6 +182,8 @@ Working on the bolts finally got me to use Stanley desk mount vice and Archimede
 
 ### Aft cant frames and transom
 
+*April - December 2024*
+
 Installing the first stern cant frame was quite exciting - it needed to fit both frame supports and wing transom at precise locations, tricky stuff.
 The more exciting it made the process, and the result looks fantastic.
 
@@ -210,11 +213,74 @@ The stern looks pretty good to me, and all together the aft cant frames installa
 ![wip_13](/images/models/trident-alert/wip_13_1920.webp)
 
 
-### Full frames
+### Full frames, the first phase
+
+*April - September 2025*
 
 Gluing up the full frames turned out to be not that different from the cant frames.
 It's just a touch more difficult since I'm dealing with the bigger pieces, and the glue-up itself takes two steps.
 
 ![wip_14](/images/models/trident-alert/wip_14_1920.webp)
+
+However, shaping and installing the double full frames is most definitely more difficult.
+All because you need to ensure they are first roughly shaped separately, then make sure they can be mounted on the keel and in the jig together.
+Then I glue them between each other in the jig, then I can finish the shaping, drill the boltholes, imitate the bolts, and do the final sanding.
+
+At first, I decided to also add a slightly bigger 0.6mm wire to bolt the frames together, as per the references I have.
+However after the careful consideration I decided against it.
+They simply will not be visible, and yet doing them adds plenty of work, and adds to the chance of ruining the frames.
+
+But even without the extra bolts, the double full frames required 88 boltholes, and marking them, drilling them,
+and putting in the brass wire to imitate bolts took me about one hour.
+
+I kept working on the frames in July/August 2025, made really good progress.
+But 14th of September I installed one frame, and put the build on pause.
+
+At that point I simply got overwhelmed with work stuff, I was suffering from a severe burnout, and the build was simply too daunting.
+
+
+### Full frames, a push to completion
+
+*November - December 2026*
+
+On 25th of November 2026 I realized that to make progress on this amazing but intimidating model,
+I need to set some deadlines for myself. And what could be a better deadline than end of the year?
+
+That's right, I set myself a goal - finish the frames by end of 2026.
+
+To achieve it, I resumed the build by preparing the next four frames - that quickly reminded me how much work it is.
+
+Honestly, at this point I felt that my decision to imitate the bolts with brass wire was a mistake.
+
+It adds tons of time and effort to the already long and tedious process of making frames,
+and those bolts are not super visible even if you know they are there.
+
+But I couldn't just stop adding them for the last 20ish frames, so continued to power through. 
+
+Thankfully I discovered the precision applicator nozzles for super glue, and this made my life easier.
+When before I would coat each brass pin in glue, push it down the pre-drilled hole, and then add more glue to seal the hole,
+now I just place an untreated pin in the hole, and then supply plenty of glue via this very thin nozzle. Much easier and faster. 
+
+
+When I installed the last double frames 17+18, I was delighted. But then I checked the manual for a first time in ages,
+and discovered that I need to install a few more half-length frames.
+
+Thankfully there are not a lot of them, and they don't require any assembly. 
+Took me only one day to install them.
+
+**After working for 2-3 hours, 4-5 days a week, I managed to complete the frames on 23th of December**.
+
+I love how it looks at this stage, but getting here was a chore...
+The repetitive nature of making those frames made it challenging to keep my enthusiasm high, and thus the momentum going.
+
+But now it's done, and I very much look forward to working on something else.
+
+![wip_15](/images/models/trident-alert/wip_15_1920.webp)
+![wip_16](/images/models/trident-alert/wip_16_1920.webp)
+![wip_17](/images/models/trident-alert/wip_17_1920.webp)
+
+Now I need to sand the inside of the hull, which will surely take a couple of hours.
+
+Then I can install the keelson and the stringers to properly bind the frames together.
 
 **To be continued...**
