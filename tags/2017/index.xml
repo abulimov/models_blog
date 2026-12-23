@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>2017 on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/2017/</link>
-    <description>Recent content in 2017 on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Mon, 30 Jan 2017 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/2017/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>I-4, 1/72, Zvezda</title>
-      <link>//models.bulimov.me/models/zvezda-i-4/</link>
-      <pubDate>Mon, 30 Jan 2017 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/zvezda-i-4/</guid>
-      <description>&lt;p&gt;This model attracted me because of it&amp;rsquo;s subject. This Tupolev I-4 plane is little known even amongst ex-USSR modellers despite being first Soviet all-metal fighter.&#xA;And it&amp;rsquo;s a &lt;a href=&#34;https://en.wikipedia.org/wiki/Sesquiplane&#34;&gt;sesquiplane&lt;/a&gt;, which is also interesting to me.&lt;/p&gt;&#xA;&lt;h2 id=&#34;model-quality&#34;&gt;Model quality&lt;/h2&gt;&#xA;&lt;p&gt;If you think that nothing surprising here, because it&amp;rsquo;s old Zvezda, here comes the surprise - it&amp;rsquo;s actually not.&#xA;It&amp;rsquo;s Zvezda making Encore Models kit from ninetieth. So the quality is even a bit worse then I expected.&#xA;Basically everything is lacking details, and cleanup took longer than normally.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>2017 on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/2017/</link>
+		<description>Recent content in 2017 on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Jan 2017 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/2017/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>I-4, 1/72, Zvezda</title>
+				<link>//models.bulimov.me/models/zvezda-i-4/</link>
+				<pubDate>Mon, 30 Jan 2017 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/zvezda-i-4/</guid>
+				<description>&lt;p&gt;This model attracted me because of it&amp;rsquo;s subject. This Tupolev I-4 plane is little known even amongst ex-USSR modellers despite being first Soviet all-metal fighter.&#xA;And it&amp;rsquo;s a &lt;a href=&#34;https://en.wikipedia.org/wiki/Sesquiplane&#34;&gt;sesquiplane&lt;/a&gt;, which is also interesting to me.&lt;/p&gt;&#xA;&lt;h2 id=&#34;model-quality&#34;&gt;Model quality&lt;/h2&gt;&#xA;&lt;p&gt;If you think that nothing surprising here, because it&amp;rsquo;s old Zvezda, here comes the surprise - it&amp;rsquo;s actually not.&#xA;It&amp;rsquo;s Zvezda making Encore Models kit from ninetieth. So the quality is even a bit worse then I expected.&#xA;Basically everything is lacking details, and cleanup took longer than normally.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

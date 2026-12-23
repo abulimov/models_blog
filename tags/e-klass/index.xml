@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>E-Klass on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/e-klass/</link>
-    <description>Recent content in E-Klass on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Sat, 16 May 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/e-klass/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>KrAZ ATZ-22, 1/72, E-Klass</title>
-      <link>//models.bulimov.me/models/eklass-atz22/</link>
-      <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/eklass-atz22/</guid>
-      <description>&lt;p&gt;I was so happy when I found this old box in the exchange stash at the IPMS Ireland Nationals 2025.&lt;/p&gt;&#xA;&lt;p&gt;It is simple, and it&amp;rsquo;s a great subject - an old civilian truck, which not only&#xA;did I see in person many times, but also grew to love in Snowrunner (a video game).&lt;/p&gt;&#xA;&lt;p&gt;You can tell from the battered look of the box that this kit&amp;rsquo;s journey, from Donetsk in Ukraine (where it was made) to Dublin, was a long one.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>E-Klass on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/e-klass/</link>
+		<description>Recent content in E-Klass on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 16 May 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/e-klass/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>KrAZ ATZ-22, 1/72, E-Klass</title>
+				<link>//models.bulimov.me/models/eklass-atz22/</link>
+				<pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/eklass-atz22/</guid>
+				<description>&lt;p&gt;I was so happy when I found this old box in the exchange stash at the IPMS Ireland Nationals 2025.&lt;/p&gt;&#xA;&lt;p&gt;It is simple, and it&amp;rsquo;s a great subject - an old civilian truck, which not only&#xA;did I see in person many times, but also grew to love in Snowrunner (a video game).&lt;/p&gt;&#xA;&lt;p&gt;You can tell from the battered look of the box that this kit&amp;rsquo;s journey, from Donetsk in Ukraine (where it was made) to Dublin, was a long one.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

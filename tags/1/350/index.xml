@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>1/350 on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/1/350/</link>
-    <description>Recent content in 1/350 on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Mon, 03 Oct 2022 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/1/350/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Varyag, 1/350, Zvezda</title>
-      <link>//models.bulimov.me/models/zvezda-varyag/</link>
-      <pubDate>Mon, 03 Oct 2022 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/zvezda-varyag/</guid>
-      <description>&lt;h2 id=&#34;protected-cruiser-varyag&#34;&gt;Protected Cruiser Varyag&lt;/h2&gt;&#xA;&lt;p&gt;Built in USA in 1899 for the Imperial Russian Navy,&#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Russian_cruiser_Varyag_(1899)&#34;&gt;Varyag&lt;/a&gt; became very famous&#xA;in Russia after the Battle of Chemulpo Bay. In that battle, she got trapped&#xA;in the bay and tried to break out by fighting against Japanese squadron.&#xA;Sadly she scored no hits on the enemy,&#xA;lost 31 men dead and 191 injured, returned back to the bay and got scuttled.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>1/350 on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/1/350/</link>
+		<description>Recent content in 1/350 on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Oct 2022 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/1/350/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Varyag, 1/350, Zvezda</title>
+				<link>//models.bulimov.me/models/zvezda-varyag/</link>
+				<pubDate>Mon, 03 Oct 2022 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/zvezda-varyag/</guid>
+				<description>&lt;h2 id=&#34;protected-cruiser-varyag&#34;&gt;Protected Cruiser Varyag&lt;/h2&gt;&#xA;&lt;p&gt;Built in USA in 1899 for the Imperial Russian Navy,&#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Russian_cruiser_Varyag_(1899)&#34;&gt;Varyag&lt;/a&gt; became very famous&#xA;in Russia after the Battle of Chemulpo Bay. In that battle, she got trapped&#xA;in the bay and tried to break out by fighting against Japanese squadron.&#xA;Sadly she scored no hits on the enemy,&#xA;lost 31 men dead and 191 injured, returned back to the bay and got scuttled.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

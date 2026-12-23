@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Lifeboat on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/lifeboat/</link>
-    <description>Recent content in Lifeboat on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Wed, 25 Dec 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/lifeboat/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>RNLI Shannon Class Lifeboat, 1/72, Airfix</title>
-      <link>//models.bulimov.me/models/airfix-rnli-shannon/</link>
-      <pubDate>Wed, 25 Dec 2024 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/airfix-rnli-shannon/</guid>
-      <description>&lt;h2 id=&#34;rnli-shannon-class-lifeboat&#34;&gt;RNLI Shannon Class Lifeboat&lt;/h2&gt;&#xA;&lt;p&gt;Shannon class is the latest class of lifeboats currently being deployed to the &lt;a href=&#34;https://en.wikipedia.org/wiki/Royal_National_Lifeboat_Institution&#34;&gt;RNLI&lt;/a&gt; fleet in UK and here in Ireland.&#xA;With the &lt;a href=&#34;https://www.bbc.com/news/uk-northern-ireland-foyle-west-19730954&#34;&gt;hull designed by the Northern Irish naval architect Peter Eyre&lt;/a&gt;, the class is named after the river Shannon.&lt;/p&gt;&#xA;&lt;p&gt;I bought this kit on &lt;strong&gt;IPMS Ireland Nationals 2024&lt;/strong&gt; (lovely show with some spectacular models on display), which adds an emotional attachment to the enjoyment of building it.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Lifeboat on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/lifeboat/</link>
+		<description>Recent content in Lifeboat on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 25 Dec 2024 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/lifeboat/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>RNLI Shannon Class Lifeboat, 1/72, Airfix</title>
+				<link>//models.bulimov.me/models/airfix-rnli-shannon/</link>
+				<pubDate>Wed, 25 Dec 2024 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/airfix-rnli-shannon/</guid>
+				<description>&lt;h2 id=&#34;rnli-shannon-class-lifeboat&#34;&gt;RNLI Shannon Class Lifeboat&lt;/h2&gt;&#xA;&lt;p&gt;Shannon class is the latest class of lifeboats currently being deployed to the &lt;a href=&#34;https://en.wikipedia.org/wiki/Royal_National_Lifeboat_Institution&#34;&gt;RNLI&lt;/a&gt; fleet in UK and here in Ireland.&#xA;With the &lt;a href=&#34;https://www.bbc.com/news/uk-northern-ireland-foyle-west-19730954&#34;&gt;hull designed by the Northern Irish naval architect Peter Eyre&lt;/a&gt;, the class is named after the river Shannon.&lt;/p&gt;&#xA;&lt;p&gt;I bought this kit on &lt;strong&gt;IPMS Ireland Nationals 2024&lt;/strong&gt; (lovely show with some spectacular models on display), which adds an emotional attachment to the enjoyment of building it.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

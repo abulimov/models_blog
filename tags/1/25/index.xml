@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>1/25 on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/1/25/</link>
-    <description>Recent content in 1/25 on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/1/25/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Providence Whaleboat, 1/25, Artesania Latina</title>
-      <link>//models.bulimov.me/models/al-whaleboat/</link>
-      <pubDate>Fri, 11 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/al-whaleboat/</guid>
-      <description>&lt;p&gt;With this small and simple kit I wanted to get a break from rigging &lt;a href=&#34;//models.bulimov.me/models/occre-terror/&#34;&gt;HMS Terror I&amp;rsquo;ve been building for over a year now&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;providence-whaleboat&#34;&gt;Providence Whaleboat&lt;/h2&gt;&#xA;&lt;p&gt;Typical whaleboat used for whaling during the 19th century in New England.&#xA;Such boats were carried on board of whaling ships and used to hunt and harpoon whales.&lt;/p&gt;&#xA;&lt;p&gt;While I definitely disapprove whaling as a practice, the whaleboat itself is quite a beautiful subject.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>1/25 on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/1/25/</link>
+		<description>Recent content in 1/25 on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 11 Dec 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/1/25/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Providence Whaleboat, 1/25, Artesania Latina</title>
+				<link>//models.bulimov.me/models/al-whaleboat/</link>
+				<pubDate>Fri, 11 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/al-whaleboat/</guid>
+				<description>&lt;p&gt;With this small and simple kit I wanted to get a break from rigging &lt;a href=&#34;//models.bulimov.me/models/occre-terror/&#34;&gt;HMS Terror I&amp;rsquo;ve been building for over a year now&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;providence-whaleboat&#34;&gt;Providence Whaleboat&lt;/h2&gt;&#xA;&lt;p&gt;Typical whaleboat used for whaling during the 19th century in New England.&#xA;Such boats were carried on board of whaling ships and used to hunt and harpoon whales.&lt;/p&gt;&#xA;&lt;p&gt;While I definitely disapprove whaling as a practice, the whaleboat itself is quite a beautiful subject.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

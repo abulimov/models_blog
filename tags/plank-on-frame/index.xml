@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Plank on Frame on Alexander Bulimov&#39;s Models</title>
-    <link>//models.bulimov.me/tags/plank-on-frame/</link>
-    <description>Recent content in Plank on Frame on Alexander Bulimov&#39;s Models</description>
-    <generator>Hugo</generator>
-    <language>en-US</language>
-    <lastBuildDate>Sun, 25 May 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//models.bulimov.me/tags/plank-on-frame/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>[WIP] HMS Alert, 1/48, Trident Models</title>
-      <link>//models.bulimov.me/models/trident-alert/</link>
-      <pubDate>Sun, 25 May 2025 00:00:00 +0000</pubDate>
-      <guid>//models.bulimov.me/models/trident-alert/</guid>
-      <description>&lt;p&gt;Since I started building wooden kits, I looked at the Plank-on-Frame models with great awe.&#xA;Exposing the internal structure of the ship with all the beautiful complexity is extremely appealing to me as an engineer.&lt;/p&gt;&#xA;&lt;p&gt;This year my wife convinced me to take the plunge and try to build one myself.&lt;/p&gt;&#xA;&lt;p&gt;After building &lt;a href=&#34;//models.bulimov.me/tags/woodenkit/&#34;&gt;10+ wooden models&lt;/a&gt; I felt confident enough to attempt building some small and well-made POF kit.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Plank on Frame on Alexander Bulimov&#39;s Models</title>
+		<link>//models.bulimov.me/tags/plank-on-frame/</link>
+		<description>Recent content in Plank on Frame on Alexander Bulimov&#39;s Models</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="//models.bulimov.me/tags/plank-on-frame/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>[WIP] HMS Alert, 1/48, Trident Models</title>
+				<link>//models.bulimov.me/models/trident-alert/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//models.bulimov.me/models/trident-alert/</guid>
+				<description>&lt;p&gt;Since I started building wooden kits, I looked at the Plank-on-Frame models with great awe.&#xA;Exposing the internal structure of the ship with all the beautiful complexity is extremely appealing to me as an engineer.&lt;/p&gt;&#xA;&lt;p&gt;This year my wife convinced me to take the plunge and try to build one myself.&lt;/p&gt;&#xA;&lt;p&gt;After building &lt;a href=&#34;//models.bulimov.me/tags/woodenkit/&#34;&gt;10+ wooden models&lt;/a&gt; I felt confident enough to attempt building some small and well-made POF kit.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
