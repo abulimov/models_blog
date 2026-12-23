@@ -56,6 +56,7 @@ I'm frankly intimidated by the complexity of this relatively small Plank-on-Fram
 
 
 ### Keel
+*January 2024*
 
 Started with the keel assembly, as per instructions.
 It consists of around 20 parts, as on the real ship. Can't get much cooler than that!
@@ -106,6 +107,7 @@ with dark wood filler I call it done.
 
 
 ### Jig
+*February 2024*
 
 Next step is installing the keel in a building jig, and assembling this jig is a serious task. It took me at least 3 hours
 to build it, with big chunk of time spent on sanding all the joints ever so slightly, otherwise the fit was too tight. I sanded the parts where keel
